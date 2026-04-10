@@ -15,13 +15,13 @@ spec:
     spec:
       containers:
         - name: gitops-demo-app
-          image: minkyuu98/gitops-demo-app:initial
+          image: minkyuu98/gitops-demo-app:cc8e1ef
           imagePullPolicy: Always
           ports:
             - containerPort: 5000
           env:
             - name: APP_VERSION
-              value: "initial"
+              value: "cc8e1ef"
           readinessProbe:
             httpGet:
               path: /health
